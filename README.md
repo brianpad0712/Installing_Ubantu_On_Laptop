@@ -1,5 +1,5 @@
-# Installing_Ubantu_On_Laptop
-Installing Ubantu on my old HP Laptop
+# Installing_Uuantu_On_Laptop
+Installing Ubuntu on my old HP Laptop
 
 <h1>Purpose</h1>
 I wanted to find another use for my old laptop, a laptop that ran extremely slowly and was constantly overheating despite attempts of fixes. I decided that I could use the laptop to install Ubantu as another form of hands-on practice.
